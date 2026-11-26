@@ -25,4 +25,8 @@ export interface ClientResponse {
     limits?: (Voltaria.ClientLimitResponse[] | null) | undefined;
     /** Additional data associated with the client */
     data?: (Record<string, unknown> | null) | undefined;
+    /** Whether this client's partner has a configured client portal */
+    has_client_portal?: boolean | undefined;
+    /** Total number of onboarding links created for this client */
+    onboarding_links_count?: number | undefined;
 }

@@ -1,5 +1,7 @@
 export * from "./accounts/client/requests/index.js";
 export * as accounts from "./accounts/index.js";
+export * from "./bankConnections/client/requests/index.js";
+export * as bankConnections from "./bankConnections/index.js";
 export * from "./clients/client/requests/index.js";
 export * as clients from "./clients/index.js";
 export * from "./collections/client/requests/index.js";
@@ -14,6 +16,8 @@ export * from "./investors/client/requests/index.js";
 export * as investors from "./investors/index.js";
 export * from "./loans/client/requests/index.js";
 export * as loans from "./loans/index.js";
+export * from "./onboardingLinks/client/requests/index.js";
+export * as onboardingLinks from "./onboardingLinks/index.js";
 export * from "./partners/client/requests/index.js";
 export * as partners from "./partners/index.js";
 export * from "./recoveries/client/requests/index.js";

@@ -7,5 +7,6 @@ export const WebhookEventTypeEnum = {
     ClientLimitUpdated: "client.limit.updated",
     PartnerLimitUpdated: "partner.limit.updated",
     BankConnectionUpdated: "bank_connection.updated",
+    BankInsightsUpdated: "bank_insights.updated",
 } as const;
 export type WebhookEventTypeEnum = (typeof WebhookEventTypeEnum)[keyof typeof WebhookEventTypeEnum];
